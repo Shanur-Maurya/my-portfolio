@@ -90,7 +90,7 @@
         "Gamification",
         "UI/UX"
       ],
-      "caseStudy": "https://30a1753b-423c-4997-8c89-cb64006e984a.filesusr.com/ugd/6f9159_83815ca4eb9742839bf544af0f9adbb0.pdf",
+      "caseStudy": "/case-studies/Job_Swipe_Case_Study.pdf",
       "image": "/assets/images/projects/jobswipe.png",
   
       "imageAlt": "JobSwipe app screens",
@@ -105,7 +105,7 @@
         "Transportation",
         "UX Research"
       ],
-      "caseStudy": "https://30a1753b-423c-4997-8c89-cb64006e984a.filesusr.com/ugd/6f9159_9c3d3109bd3a432ca24dce7308e2f0f1.pdf",
+      "caseStudy": "/case-studies/Go_Bus_Case_Study.pdf",
       "image": "/assets/images/projects/gobus.png",
       "imageAlt": "GoBus app screens",
       "visible": true,
